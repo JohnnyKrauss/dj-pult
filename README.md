@@ -1,2 +1,5 @@
-# dj-pult
-Privates DJ-Pult fuer Hauspartys ueber Spotify. BPM- und Tonart-Daten von GetSongBPM (getsongbpm.com).
+# DJ-Pult
+
+Privates DJ-Pult fuer Hauspartys: steuert Spotify vom Mac aus und plant Gaestewuensche passend zu Tempo und Tonart ein.
+
+BPM- und Tonart-Daten: GetSongBPM - https://getsongbpm.com
